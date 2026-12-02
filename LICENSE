@@ -1,3 +1,19 @@
+AdaFace License
+
+Pretrained models
+-----------------
+The pretrained AdaFace models are free to use for non-commercial research.
+
+Commercial use of the models requires a license from Michigan State University.
+Contact MSU Technologies:
+  - Email: msut@msu.edu
+  - Web:   https://innovationcenter.msu.edu/contact/
+           (Area of Interest: Technology Commercialization/Licensing)
+
+Code
+----
+The source code in this repository is released under the MIT License below.
+
 MIT License
 
 Copyright (c) 2022 Minchul Kim

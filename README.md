@@ -23,6 +23,13 @@ The paper (https://arxiv.org/abs/2204.00964) is presented in CVPR 2022 (Oral).
 [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/adaface-quality-adaptive-margin-for-face/surveillance-to-single-on-ijb-s)](https://paperswithcode.com/sota/surveillance-to-single-on-ijb-s?p=adaface-quality-adaptive-margin-for-face)
 [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/adaface-quality-adaptive-margin-for-face/surveillance-to-surveillance-on-ijb-s)](https://paperswithcode.com/sota/surveillance-to-surveillance-on-ijb-s?p=adaface-quality-adaptive-margin-for-face)
 
+### License
+
+- **Non-commercial research:** free to use.
+- **Commercial use:** the AdaFace model requires a license from Michigan State University. Contact MSU Technologies at msut@msu.edu or https://innovationcenter.msu.edu/contact/ (Area of Interest: *Technology Commercialization/Licensing*).
+
+See [LICENSE](LICENSE) for the full terms.
+
 ### Repository Updates
 - [x] [CVLFace](https://github.com/mk-minchul/CVLface) is the **new official repository** for AdaFace (supports various architectures such as ViT, SWIN-ViT, KP-RPE, etc).
 - [x] Added PartialFC AdaFace implementation at [CVLFace](https://github.com/mk-minchul/CVLface) (and much more functionalities related to face recognition for conducting research).
@@ -95,6 +102,8 @@ pip install -r requirements.txt
 - [IMPORTANT] Note that our implementation assumes that input to the model is `BGR` color channel as in `cv2` package. InsightFace models assume `RGB` color channel as in `PIL` package. So all our evaluation code uses `BGR` color channel with `cv2` package.
 
 # Pretrained Models
+> **License:** free for non-commercial research. Commercial use requires a license from MSU Technologies (msut@msu.edu). See [License](#license).
+
 Note that our pretrained model takes the input in BGR color channel. 
 This is different from the InsightFace released model which uses RGB color channel. 
 
